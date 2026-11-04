@@ -20,6 +20,8 @@ abbr fish-reload "source ~/.config/fish/config.fish"
 
 abbr config "cd /home/david/arch-config/config"
 
+abbr -a svim "sudoedit"
+
 # Bind to (Alt-R)
 bind \er add_-r_to_command
 

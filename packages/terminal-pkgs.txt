@@ -1,7 +1,5 @@
 fish
-kitty
-vim-spell-en
 tmux
 gvim
 git
-
+vim-spell-en

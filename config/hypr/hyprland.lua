@@ -37,7 +37,7 @@ local terminal = "kitty"
 
 local fileManager = "dolphin"
 
-local menu = "wofi"
+local menu = "wofi --show drun"
 
 local browser = "chromium"
 
@@ -123,6 +123,10 @@ hl.config({
             inactive_border = "rgba(595959aa)",
         },
     },
+	-- background {
+	-- immediate_render = true
+	-- },
+
 })
 
 -- https://wiki.hypr.land/Configuring/Variables/#decoration
@@ -238,6 +242,7 @@ hl.config({
         disable_hyprland_logo = true,
         -- If true disables the random hyprland logo / anime girl background. :(
 		disable_splash_rendering = true,
+		background_color = "0x000000"
     },
 })
 
@@ -516,33 +521,31 @@ hl.window_rule({
 hl.window_rule({
   name = "match_vscode_class",
   match = { 
-    class = "code" 
+    class = "com.microsoft.VSCode" 
   },
-  workspace = "7",
+  workspace = "7 silent",
   no_initial_focus = true
 })
 
 
 -- Autostart
 hl.on("hyprland.start", function()
-	hl.exec_cmd("systemctl --user start hyprpolkitagent")
-    hl.exec_cmd("hyprlock")
-    hl.exec_cmd("hyprpaper")
+	-- hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    hl.exec_cmd("hyprlock --immediate-render")
+    -- hl.exec_cmd("hyprpaper")
+	hl.exec_cmd("sleep 0.2 && hyprpaper") 
     hl.exec_cmd("waybar")
     hl.exec_cmd("mako")
     hl.exec_cmd("[workspace 1] kitty -e tmux")
     hl.exec_cmd("[workspace 2 silent] chromium")
 
 	if tonumber(os.date("%H")) < 10 then
-		-- hl.exec_cmd("touch ~/bambu-startup")
-		-- hl.exec_cmd('echo $(date +%H) >> ~/bambu-startup')
 		hl.exec_cmd("[workspace 3 silent] bambustudio")
+    	hl.exec_cmd("[workspace 4 silent] slack")
+    	hl.exec_cmd("[workspace 6 silent] kicad")
 	end
-
-    hl.exec_cmd("[workspace 4 silent] slack")
 	
-    hl.exec_cmd("[workspace 6 silent] kicad")
-    hl.exec_cmd("[workspace 7 silent] code")
-    hl.exec_cmd("[workspace 8 silent] arduino-ide")
+    -- hl.exec_cmd("[workspace 7 silent] code")
+    -- hl.exec_cmd("[workspace 8 silent] arduino-ide")
 end)
 

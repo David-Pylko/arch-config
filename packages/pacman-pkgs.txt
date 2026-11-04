@@ -6,12 +6,12 @@ avr-libc
 avrdude
 base
 base-devel
-blender
 bluez
 bluez-utils
 bolt
 brightnessctl
 bun
+calibre
 chromium
 cups
 cups-pk-helper
@@ -21,6 +21,7 @@ docker-compose
 dolphin
 dunst
 efibootmgr
+evtest
 fastfetch
 feh
 fish
@@ -70,6 +71,7 @@ noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 npm
+obsidian
 openocd
 openssh
 otf-commit-mono-nerd
@@ -80,10 +82,14 @@ pipewire
 pipewire-alsa
 pipewire-jack
 pipewire-pulse
+plymouth
 polkit-kde-agent
 powertop
+protontricks
+python-evdev
 python-pip
 python-pipx
+qpdf
 qt5-wayland
 qt6-wayland
 qt6ct
@@ -99,6 +105,8 @@ tldr
 tlp
 tmux
 ttf-dejavu
+ttf-fira-code
+ttf-fira-sans
 ttf-jetbrains-mono-nerd
 udiskie
 unzip

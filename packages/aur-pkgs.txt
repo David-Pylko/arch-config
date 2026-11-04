@@ -5,10 +5,17 @@ brother-hl-l3220cdw
 brother-hll2350dw
 debtap
 dnspyex-wine-bin
+downgrade
 jadens-printer-driver
 logiops
+plymouth-theme-arch-beat
+plymouth-theme-arch-charge
+plymouth-theme-arch-charge-big
+plymouth-theme-arch-logo
 shopify-cli
 slack-desktop
+ttf-librebarcode
 ttf-material-symbols-variable-git
 visual-studio-code-bin
+xerox-workcentre-6515-6510
 yay
