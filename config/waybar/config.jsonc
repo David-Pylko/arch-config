@@ -322,6 +322,8 @@
   "mpris": {
     "format": "{player_icon} {title} - {artist}",
     "format-paused": "{status_icon} {title} - {artist}",
+	"format-stopped": "",
+	"format-disconnected": "",
 
     "player-icons": {
       "default": "󰝚 ",

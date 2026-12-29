@@ -407,27 +407,31 @@ hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. 9, hl.dsp.window.move({ workspac
 
 hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. 0, hl.dsp.window.move({ workspace = 10 }))
 
--- Move active window to a workspace with mainMod + SHIFT + [0-9]
+-- Send active window to a workspace with mainMod + CONTROL + [0-9]
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 1, hl.dsp.window.move({ workspace = 1 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 1, hl.dsp.window.move({ workspace = 1, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 2, hl.dsp.window.move({ workspace = 2 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 2, hl.dsp.window.move({ workspace = 2, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 3, hl.dsp.window.move({ workspace = 3 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 3, hl.dsp.window.move({ workspace = 3, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 4, hl.dsp.window.move({ workspace = 4 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 4, hl.dsp.window.move({ workspace = 4, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 5, hl.dsp.window.move({ workspace = 5 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 5, hl.dsp.window.move({ workspace = 5, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 6, hl.dsp.window.move({ workspace = 6 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 6, hl.dsp.window.move({ workspace = 6, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 7, hl.dsp.window.move({ workspace = 7 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 7, hl.dsp.window.move({ workspace = 7, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 8, hl.dsp.window.move({ workspace = 8 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 8, hl.dsp.window.move({ workspace = 8, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 9, hl.dsp.window.move({ workspace = 9 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 9, hl.dsp.window.move({ workspace = 9, follow = false }))
 
-hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 0, hl.dsp.window.move({ workspace = 10 }))
+hl.bind(mainMod .. " + " .. "CONTROL" .. " + " .. 0, hl.dsp.window.move({ workspace = 10, follow = false }))
+
+
+
+
 
 -- Example special workspace (scratchpad)
 
